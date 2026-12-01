@@ -1,0 +1,1 @@
+{"ucp":{"version":"2026-08-25","services":{"dev.ucp.shopping":[{"version":"2026-08-25","transport":"mcp","endpoint":"https://95.217.164.32.sslip.io/ucp/mcp"}]},"capabilities":{"dev.ucp.shopping.catalog.search":[{"version":"2026-08-25"}]},"payment_handlers":{"dev.shopify.card":[{"id":"shopify.card","version":"2026-01-15"}]}}}
